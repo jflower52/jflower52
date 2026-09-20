@@ -1,6 +1,6 @@
 <!-- 타이틀 -->
 <div align= "center">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&color=3c3c3c&height=120&text=✨️%20Hojun's%20GitHub%20✨️&animation=&fontColor=8badfe&fontSize=40" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&color=3c3c3c&height=120&text=🍀%20Hojun's%20GitHub%20🍀&animation=&fontColor=8badfe&fontSize=40" />
 </div>
 
 <br>
